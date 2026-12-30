@@ -1,0 +1,22 @@
+Road Link Matrix (1 = road exists, 0 = no road)
+   V0 V1 V2 V3 V4 V5 V6 V7
+V0   0  1  1  0  0  0  0  0
+V1   1  0  0  1  0  0  0  0
+V2   1  0  0  1  0  0  0  0
+V3   0  1  1  0  1  0  0  0
+V4   0  0  0  1  0  0  0  0
+V5   0  0  0  0  0  0  1  0
+V6   0  0  0  0  0  1  0  0
+V7   0  0  0  0  0  0  0  0
+
+Village Road Network
+V0 connects to: V2 V1  | Roads = 2
+V1 connects to: V3 V0  | Roads = 2
+V2 connects to: V3 V0  | Roads = 2
+V3 connects to: V4 V2 V1  | Roads = 3 (Major junction)
+V4 connects to: V3  | Roads = 1
+V5 connects to: V6  | Roads = 1
+V6 connects to: V5  | Roads = 1
+V7 connects to:  | Roads = 0 (Isolated - needs new road)
+
+Total roads in district: 6
